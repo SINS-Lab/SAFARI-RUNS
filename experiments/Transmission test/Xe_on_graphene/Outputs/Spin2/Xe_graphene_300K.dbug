@@ -1,0 +1,72 @@
+Loading Info From: Xe_graphene_newspin2/Xe_graphene
+
+40000.0 0.0 0.00 129 Xe
+0.5 250 2.5 0.5
+3 f
+180.0 180.0 180.0
+1e-08 1e-4
+0.3 0.0 1e-06
+12
+t
+5.0
+20000
+10.0 0.002
+0.0 0.0003
+2 200
+100000000
+-1.23 0.1 1.23 -1.22975607 0.00000000 1.22975607 1.22975607 0.00000000 -1.22975607
+-1.42 0.1 1.42 -0.71000000 -1.42000000 -0.71000000 0.71000000 1.42000000 0.71000000
+666 666
+5.0 5.0
+4 1 0
+2.07060089e+04 9.53112922e+00 1.61267560e+05 1.12965553e+02
+2 0
+1.26 2.0
+300 0.9436337324 1
+f
+-1.5 8.1
+2.46 2.46 2.46
+4
+1.0 1.0 1.0 1
+1.0 0.5 0.5 1
+0.5 1.0 0.5 1
+0.5 0.5 1.0 1
+1
+12.011 6 C
+5.0 5.0 5.0
+t 1.5 10 2
+0 0 1 t 0 0 1
+0 0
+Override of Temperature: 300
+
+Loaded SAFIO
+Loaded Settings, Initializing Potentials and Temperatures
+Saving Potentials
+Initializing Temperature
+Initialized Potentials, Building Lattice
+Loading Lattice from Xe_graphene_newspin2/Xe_graphene.crys_in
+Loaded 126 sites from file
+Lattice loaded
+Initializing surface mask of size 6
+Printing Lattice
+Running Montecarlo
+Initializing RNG, seed: 0.580837
+Initializing RNG, seed: 0.468013
+Initializing RNG, seed: 0.331318
+Initializing RNG, seed: 0.202911
+Initializing RNG, seed: 0.120736
+
+Total Out of Phi  (-5):   0
+Total Trapped     (-10):  0
+Total Stuck       (-100): 0
+Total Buried      (-200): 0
+Total Froze       (-300): 0
+Total OOB         (-400): 0
+Total Errored     (-500): 3212
+Total Intersected (-600): 0
+Total Out of Mask: 33366661
+
+Total number particles: 100000000
+Time per particle: 0.2996ms
+
+Total Runtime: 2.996e+04s
