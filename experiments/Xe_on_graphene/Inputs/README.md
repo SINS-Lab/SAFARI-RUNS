@@ -1,0 +1,1 @@
+Spin 2 has the necessary input files used for exploratory Xe-C interaction potential and ZBL has the input files for ZBL generated potentials. 
